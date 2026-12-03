@@ -25,12 +25,16 @@ const SITE = {
 
   // 「〇〇を知る」を押すと出るページ（担当と制作物）
   works: {
-    role: "早稲田祭2026公式サイト制作",
+    role: `新歓サイト制作
+早稲田祭2026公式サイト制作
+会計担当`,
     items: [
       // link: "profile" にすると、このサイトのプロフィールページに進みます
       //       ほかのサイトに飛ばしたいときは "https://..." を書きます（空ならタップしても何もしません）
       // image: 制作物のスクリーンショット 例: "images/work-timetable.png"
-      { title: "早稲田祭2026公式サイトー〇〇", image: "", link: "" },
+      { title: "新歓サイトーよくある質問・お問い合わせ", image: "images/work-shinkan-question.webp", link: "https://wasedasai.github.io/26-Shinkan/pages/question.html" },
+      { title: "早稲田祭2026公式サイトーお問い合わせ", image: "images/work-official-contact.png", link: "https://wasedasai.net/contact" },
+      { title: "早稲田祭2026公式サイトーメッセージ企画", image: "images/work-official-message.png", link: "https://wasedasai.net/message" },
     ],
   },
 
